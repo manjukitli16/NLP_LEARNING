@@ -1,0 +1,6 @@
+﻿resume.docx
+resume.db
+*.db
+__pycache__/
+.venv/
+.env

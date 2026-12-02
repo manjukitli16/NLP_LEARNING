@@ -1,0 +1,21 @@
+RAHUL KUMAR
+
+Phone: +91 9876543210
+Email: rahul@gmail.com
+
+EDUCATION
+BCA - KLE College, Gadag
+PUC - Government College, Gadag
+
+TECHNICAL SKILLS
+Python, Java, HTML, CSS, MySQL
+
+PROJECTS
+1. Student Management System
+Developed using Python and MySQL.
+
+2. Online Shopping Website
+Developed using HTML, CSS and JavaScript.
+
+EXPERIENCE
+Fresher
